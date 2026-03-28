@@ -2,7 +2,7 @@
 
 set -eu
 
-REPO="restart2000/async-collab-skill"
+REPO="WaytoAIC/async-collab-skill"
 REF="main"
 SKILL_NAME="async-collab"
 TARGET="auto"
@@ -23,7 +23,7 @@ Options:
   --target   Install target. auto|codex|openclaw. Default: auto
   --dest     Override the skills root directory. The script installs into DIR/async-collab
   --ref      Branch or tag to install. Default: main
-  --repo     GitHub repo in OWNER/REPO form. Default: restart2000/async-collab-skill
+  --repo     GitHub repo in OWNER/REPO form. Default: WaytoAIC/async-collab-skill
   -h, --help Show this help
 EOF
 }
