@@ -1,0 +1,4 @@
+interface:
+  display_name: "Async Collab"
+  short_description: "Run async work loops across local files or Feishu"
+  default_prompt: "Use $async-collab to set up or continue an asynchronous collaboration loop with a task source, delivery target, and heartbeat pickup."
